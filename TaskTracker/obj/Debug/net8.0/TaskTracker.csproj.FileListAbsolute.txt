@@ -1,0 +1,14 @@
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\bin\Debug\net8.0\TaskTracker.exe
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\bin\Debug\net8.0\TaskTracker.deps.json
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\bin\Debug\net8.0\TaskTracker.runtimeconfig.json
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\bin\Debug\net8.0\TaskTracker.dll
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\bin\Debug\net8.0\TaskTracker.pdb
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.AssemblyInfoInputs.cache
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.AssemblyInfo.cs
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.csproj.CoreCompileInputs.cache
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.dll
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\refint\TaskTracker.dll
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.pdb
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\TaskTracker.genruntimeconfig.cache
+D:\OTHER\Business\Sogki\c-sharp-project\TaskTracker\obj\Debug\net8.0\ref\TaskTracker.dll
